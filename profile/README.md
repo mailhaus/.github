@@ -2,13 +2,15 @@
 
 **All your mail in house.**
 
-Mailhaus is a desktop mail client for Linux and Windows: Microsoft 365, Google Workspace and IMAP in one window,
+Mailhaus is a cross-platform desktop mail client, for Linux and Windows: Microsoft 365, Google Workspace and IMAP in one window,
 with one private copy of your mail on your own computer.
 
 - **Less is more.** Fast, light and calm: search every account at once and get answers as you type, across years
   of mail. The message list glides through a hundred thousand messages, and a clean interface keeps out of the way.
 - **No tracking.** No telemetry, no ads, no account with us. Remote images, the usual trackers in mail, stay blocked
   until you allow them for a message.
+- **Cross-platform.** The same application on Linux (a .deb with its apt repository) and Windows (an installer),
+  with signed automatic updates.
 - **All your accounts in one window.** Microsoft 365 with its shared mailboxes, Google Workspace and IMAP, kept in
   sync in the background.
 - **Mail, contacts and calendars.** Drafts and attachments, your address books and your organisation's directory,

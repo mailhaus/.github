@@ -9,8 +9,8 @@ with one private copy of your mail on your own computer.
   of mail. The message list glides through a hundred thousand messages, and a clean interface keeps out of the way.
 - **No tracking.** No telemetry, no ads, no account with us. Remote images, the usual trackers in mail, stay blocked
   until you allow them for a message.
-- **Cross-platform.** The same application on Linux (a .deb with its apt repository) and Windows (an installer),
-  with signed automatic updates.
+- **Cross-platform.** The same application on Linux (a .deb with its apt repository) and Windows (an installer).
+  Every update is checked against our signature before it is installed.
 - **All your accounts in one window.** Microsoft 365 with its shared mailboxes, Google Workspace and IMAP, kept in
   sync in the background.
 - **Mail, contacts and calendars.** Drafts and attachments, your address books and your organisation's directory,
